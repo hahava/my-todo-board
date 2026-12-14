@@ -1,4 +1,4 @@
-FROM adoptopenjdk/openjdk11:ubi
+FROM eclipse-temurin:11-jre
 
 ARG ROOT_DIR=backend
 
